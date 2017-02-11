@@ -1,2 +1,2 @@
 # TelnetKek
-**Telnet Kek is RedCrafted's Custom Telnet Client. You are not free to fork this whatsoever. If you do we will kindly ask you to delete that forked repository. You can compile it though!**
+**TelnetKek was redesigned by @AvalancheYT, a telnet client forked from @StevenLawson's FreedomTelnetClient. RedCrafted server are using this client.**
